@@ -1,0 +1,1 @@
+Use British English with natural phrasing and plausible corrections of dates, prices or places. Mix questions that test details with questions about the speaker's purpose. Do not depend on background knowledge.

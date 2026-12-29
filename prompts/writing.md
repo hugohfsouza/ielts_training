@@ -1,0 +1,1 @@
+For letters, vary the relationship between sender and recipient. For essays, favour everyday public issues that can be discussed without specialist knowledge. Ask for a clear position or a practical solution.

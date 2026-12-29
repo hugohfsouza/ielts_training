@@ -1,0 +1,1 @@
+Use realistic situations from life and work in an English-speaking country. Include paraphrases and plausible distractors. Where appropriate, test the difference between a contradiction and missing information.
